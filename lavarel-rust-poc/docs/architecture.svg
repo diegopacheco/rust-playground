@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="560" viewBox="0 0 1180 560"><defs>
+<filter id="wobble" filterUnits="userSpaceOnUse" x="0" y="0" width="1180" height="560"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
+<marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2b2b2b"/></marker>
+</defs>
+<rect width="1180" height="560" fill="#fffdf8"/>
+<g font-family="Caveat, 'Comic Sans MS', cursive" fill="#2b2b2b">
+<rect x="40" y="70" width="300" height="230" rx="14" fill="#dbeafe" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="190" y="143.66666666666666" font-size="22" font-weight="700" text-anchor="middle">Browser UI :5180</text><text x="190" y="167.66666666666666" font-size="20"  text-anchor="middle">React 19 + TanStack Router</text><text x="190" y="191.66666666666666" font-size="20"  text-anchor="middle">TanStack Query (cache, optimistic)</text><text x="190" y="215.66666666666666" font-size="20"  text-anchor="middle">TanStack Form + Table 9</text><text x="190" y="239.66666666666666" font-size="20"  text-anchor="middle">Bun + Vite 8 + TypeScript 7</text>
+<rect x="40" y="350" width="300" height="160" rx="14" fill="#fce7f3" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="190" y="400.6666666666667" font-size="22" font-weight="700" text-anchor="middle">Tests</text><text x="190" y="424.6666666666667" font-size="20"  text-anchor="middle">cargo test: #[laravel::test]</text><text x="190" y="448.6666666666667" font-size="20"  text-anchor="middle">isolated app per test</text><text x="190" y="472.6666666666667" font-size="20"  text-anchor="middle">bun test: parsers + http client</text>
+<rect x="470" y="30" width="680" height="350" rx="18" fill="#fff7ed" stroke="#2b2b2b" stroke-width="2.2" stroke-dasharray="8 6" filter="url(#wobble)"/>
+<text x="810" y="60" font-size="24" font-weight="700" text-anchor="middle">Laravel Rust 0.3 backend (Rust 2024 edition)</text>
+<rect x="490" y="80" width="220" height="64" rx="14" fill="#dcfce7" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="600" y="107" font-size="20" font-weight="700" text-anchor="middle">Axum + Tokio :8000</text><text x="600" y="129" font-size="18"  text-anchor="middle">laravel serve</text>
+<rect x="750" y="80" width="180" height="64" rx="14" fill="#dcfce7" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="840" y="107" font-size="20" font-weight="700" text-anchor="middle">config/cors.rs</text><text x="840" y="129" font-size="18"  text-anchor="middle">api/* any origin</text>
+<rect x="960" y="80" width="170" height="64" rx="14" fill="#dcfce7" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="1045" y="107" font-size="20" font-weight="700" text-anchor="middle">health route</text><text x="1045" y="129" font-size="18"  text-anchor="middle">GET /up</text>
+<rect x="490" y="175" width="220" height="70" rx="14" fill="#fef9c3" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="600" y="205" font-size="20" font-weight="700" text-anchor="middle">routes/api.rs</text><text x="600" y="227" font-size="18"  text-anchor="middle">resource!(tasks)</text>
+<rect x="750" y="175" width="380" height="70" rx="14" fill="#fef9c3" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="940" y="205" font-size="20" font-weight="700" text-anchor="middle">http/handlers/tasks.rs</text><text x="940" y="227" font-size="18"  text-anchor="middle">Valid&lt;NewTask&gt;, Query&lt;TaskFilters&gt;, model binding</text>
+<rect x="490" y="282" width="220" height="78" rx="14" fill="#ede9fe" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="600" y="305" font-size="20" font-weight="700" text-anchor="middle">models/task.rs</text><text x="600" y="327" font-size="18"  text-anchor="middle">#[model] typed columns</text><text x="600" y="349" font-size="18"  text-anchor="middle">#[factory]</text>
+<rect x="750" y="282" width="170" height="78" rx="14" fill="#ede9fe" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="835" y="316" font-size="20" font-weight="700" text-anchor="middle">events</text><text x="835" y="338" font-size="18"  text-anchor="middle">TaskCompleted</text>
+<rect x="960" y="282" width="170" height="78" rx="14" fill="#ede9fe" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="1045" y="305" font-size="20" font-weight="700" text-anchor="middle">listeners</text><text x="1045" y="327" font-size="18"  text-anchor="middle">log_completed_task</text><text x="1045" y="349" font-size="18"  text-anchor="middle">#[listener]</text>
+<rect x="490" y="440" width="220" height="80" rx="14" fill="#e0f2fe" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="600" y="464" font-size="20" font-weight="700" text-anchor="middle">SQLite</text><text x="600" y="486" font-size="18"  text-anchor="middle">storage/app/</text><text x="600" y="508" font-size="18"  text-anchor="middle">database.sqlite</text>
+<rect x="780" y="440" width="260" height="80" rx="14" fill="#e0f2fe" stroke="#2b2b2b" stroke-width="2.2" filter="url(#wobble)"/><text x="910" y="464" font-size="20" font-weight="700" text-anchor="middle">database/migrations</text><text x="910" y="486" font-size="18"  text-anchor="middle">compiled into the binary</text><text x="910" y="508" font-size="18"  text-anchor="middle">+ seeders</text>
+<path d="M342 112 L486 112" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<text x="414" y="100" font-size="18" text-anchor="middle">JSON + CORS</text>
+<text x="414" y="134" font-size="16" text-anchor="middle">X-Correlation-Id</text>
+<path d="M600 146 L600 172" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<path d="M712 210 L746 210" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<path d="M790 247 L680 279" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<path d="M860 247 L840 279" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<path d="M922 321 L956 321" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<path d="M600 362 L600 436" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<path d="M778 480 L714 480" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<path d="M190 348 L190 304" stroke="#2b2b2b" stroke-width="2.4" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+<text x="200" y="332" font-size="16">checks</text>
+</g>
+</svg>
