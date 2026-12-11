@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="nextest-run" tests="2" failures="1" errors="0">
+    <testsuite name="parcelhub" tests="2" disabled="0" errors="0" failures="1">
+        <testcase name="shipping::quote::tests::the_first_half_kilo_costs_only_the_zone_base" classname="parcelhub" time="0.010"/>
+        <testcase name="shipping::quote::tests::express_adds_half_the_price" classname="parcelhub" time="0.020"><failure type="test failure">assertion failed</failure></testcase>
+    </testsuite>
+</testsuites>

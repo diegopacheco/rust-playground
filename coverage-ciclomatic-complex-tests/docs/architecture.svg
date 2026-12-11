@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700');
+      .t { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 23px; font-weight: 700; text-anchor: middle; fill: #1d2433; }
+      .s { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 18px; text-anchor: middle; fill: #34405a; }
+      .l { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 20px; text-anchor: middle; fill: #5a3e9b; }
+    </style>
+    <filter id="wobble" filterUnits="userSpaceOnUse" x="0" y="0" width="1120" height="470">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="3"/>
+      <feDisplacementMap in="SourceGraphic" scale="3"/>
+    </filter>
+    <marker id="head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#2b2b2b"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="470" fill="#fffdf8"/>
+  <g filter="url(#wobble)">
+    <rect x="30" y="40" width="220" height="150" rx="14" fill="#fff3bf" stroke="#2b2b2b" stroke-width="2.2"/>
+  </g>
+  <text x="140" y="70" class="t">scripts/*.sh</text>
+  <text x="140" y="96" class="s">unit, property</text>
+  <text x="140" y="118" class="s">integration, e2e</text>
+  <text x="140" y="140" class="s">coverage, complexity</text>
+  <g filter="url(#wobble)">
+    <rect x="330" y="30" width="250" height="170" rx="14" fill="#d0ebff" stroke="#2b2b2b" stroke-width="2.2"/>
+  </g>
+  <text x="455" y="60" class="t">Test tools</text>
+  <text x="455" y="86" class="s">nextest + llvm-cov</text>
+  <text x="455" y="108" class="s">arborist</text>
+  <text x="455" y="130" class="s">vitest + coverage-v8</text>
+  <text x="455" y="152" class="s">oxlint, playwright</text>
+  <g filter="url(#wobble)">
+    <rect x="680" y="40" width="230" height="150" rx="14" fill="#d3f9d8" stroke="#2b2b2b" stroke-width="2.2"/>
+  </g>
+  <text x="795" y="70" class="t">reports/</text>
+  <text x="795" y="96" class="s">JUnit XML per type</text>
+  <text x="795" y="118" class="s">coverage JSON</text>
+  <text x="795" y="140" class="s">complexity JSON</text>
+  <g filter="url(#wobble)">
+    <rect x="680" y="280" width="250" height="150" rx="14" fill="#ffdeeb" stroke="#2b2b2b" stroke-width="2.2"/>
+  </g>
+  <text x="805" y="310" class="t">Rust backend (axum)</text>
+  <text x="805" y="336" class="s">parsers + ReportService</text>
+  <text x="805" y="358" class="s">shipping API</text>
+  <text x="805" y="380" class="s">port 8090</text>
+  <g filter="url(#wobble)">
+    <rect x="330" y="290" width="250" height="130" rx="14" fill="#e5dbff" stroke="#2b2b2b" stroke-width="2.2"/>
+  </g>
+  <text x="455" y="320" class="t">Admin UI (React)</text>
+  <text x="455" y="346" class="s">TanStack Router/Query</text>
+  <text x="455" y="368" class="s">TanStack Table</text>
+  <text x="455" y="390" class="s">port 3090</text>
+  <g filter="url(#wobble)">
+    <rect x="30" y="300" width="220" height="110" rx="14" fill="#ffe8cc" stroke="#2b2b2b" stroke-width="2.2"/>
+  </g>
+  <text x="140" y="330" class="t">Browser</text>
+  <text x="140" y="356" class="s">team reads the</text>
+  <text x="140" y="378" class="s">quality data</text>
+  <path d="M252 115 L326 115" stroke="#2b2b2b" stroke-width="2.2" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+  <text x="289" y="100" class="l">run</text>
+  <path d="M582 115 L676 115" stroke="#2b2b2b" stroke-width="2.2" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+  <text x="629" y="100" class="l">write</text>
+  <path d="M795 192 L800 276" stroke="#2b2b2b" stroke-width="2.2" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+  <text x="860" y="238" class="l">read files</text>
+  <path d="M676 355 L584 355" stroke="#2b2b2b" stroke-width="2.2" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+  <text x="630" y="340" class="l">/api JSON</text>
+  <path d="M326 355 L254 355" stroke="#2b2b2b" stroke-width="2.2" fill="none" marker-end="url(#head)" filter="url(#wobble)"/>
+  <text x="290" y="340" class="l">renders</text>
+</svg>

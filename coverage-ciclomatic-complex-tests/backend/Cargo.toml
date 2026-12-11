@@ -1,0 +1,17 @@
+[package]
+name = "parcelhub"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.9"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "net", "fs"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["json"] }
+uuid = { version = "1.29.3", features = ["v4"] }
+
+[dev-dependencies]
+proptest = "1.12.0"
+reqwest = { version = "0.13.5", default-features = false, features = ["json"] }

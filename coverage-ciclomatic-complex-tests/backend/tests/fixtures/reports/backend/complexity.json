@@ -1,0 +1,1 @@
+[{"path":"src/shipping/quote.rs","language":"Rust","functions":[{"name":"validate","start_line":70,"end_line":84,"cognitive":5,"cyclomatic":7,"sloc":15,"exceeds_threshold":null},{"name":"rate","start_line":62,"end_line":68,"cognitive":1,"cyclomatic":3,"sloc":7,"exceeds_threshold":null}],"file_cognitive":6,"file_cyclomatic":10,"file_sloc":200}]
