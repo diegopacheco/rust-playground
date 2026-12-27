@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590"><defs>
+<filter id="wobble" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="590"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
+<marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2b2b2b"/></marker></defs>
+<rect width="1200" height="590" fill="#fffdf8"/><g font-family="Caveat, 'Comic Sans MS', cursive" fill="#2b2b2b">
+<rect x="30" y="175" width="230" height="120" rx="14" fill="#dbeafe" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="145" y="216" font-size="23" font-weight="700" text-anchor="middle">producer</text><text x="145" y="242" font-size="20"  text-anchor="middle">one JSON order per send</text><text x="145" y="268" font-size="20"  text-anchor="middle">key = customer</text>
+<rect x="370" y="30" width="430" height="420" rx="14" fill="#fff7ed" stroke="#2b2b2b" stroke-width="2.2" stroke-dasharray="8 6" filter="url(#wobble)"/>
+<text x="585" y="64" font-size="25" text-anchor="middle"><tspan font-weight="700">Apache Iggy 0.10.0 in Podman</tspan></text>
+<text x="585" y="92" font-size="20" text-anchor="middle">stream shop, topic orders</text>
+<rect x="410" y="110" width="350" height="64" rx="14" fill="#fef9c3" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="585" y="136" font-size="23" font-weight="700" text-anchor="middle">partition 0</text><text x="585" y="162" font-size="20"  text-anchor="middle">no customer hashes here</text>
+<rect x="410" y="192" width="350" height="64" rx="14" fill="#fef9c3" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="585" y="218" font-size="23" font-weight="700" text-anchor="middle">partition 1</text><text x="585" y="244" font-size="20"  text-anchor="middle">carl</text>
+<rect x="410" y="274" width="350" height="64" rx="14" fill="#fef9c3" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="585" y="300" font-size="23" font-weight="700" text-anchor="middle">partition 2</text><text x="585" y="326" font-size="20"  text-anchor="middle">ana, bob, dora</text>
+<rect x="410" y="364" width="350" height="64" rx="14" fill="#ede9fe" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="585" y="390" font-size="23" font-weight="700" text-anchor="middle">group billing</text><text x="585" y="416" font-size="20"  text-anchor="middle">committed offset per partition</text>
+<rect x="930" y="100" width="240" height="110" rx="14" fill="#dcfce7" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="1050" y="149" font-size="23" font-weight="700" text-anchor="middle">worker-1</text><text x="1050" y="175" font-size="20"  text-anchor="middle">reads partition 1</text>
+<rect x="930" y="250" width="240" height="110" rx="14" fill="#dcfce7" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="1050" y="299" font-size="23" font-weight="700" text-anchor="middle">worker-2</text><text x="1050" y="325" font-size="20"  text-anchor="middle">reads partition 2</text>
+<rect x="370" y="500" width="200" height="64" rx="14" fill="#fce7f3" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="470" y="526" font-size="23" font-weight="700" text-anchor="middle">web UI</text><text x="470" y="552" font-size="20"  text-anchor="middle">port 3000, /ui</text>
+<rect x="600" y="500" width="200" height="64" rx="14" fill="#e0f2fe" stroke="#2b2b2b" stroke-width="2.2"  filter="url(#wobble)"/><text x="700" y="526" font-size="23" font-weight="700" text-anchor="middle">volume</text><text x="700" y="552" font-size="20"  text-anchor="middle">iggy-data</text>
+<path d="M262 235 L366 235" stroke="#2b2b2b" stroke-width="2.4" fill="none"  marker-end="url(#head)"/>
+<text x="314" y="222" font-size="20" text-anchor="middle">TCP 8090</text>
+<path d="M764 224 L926 160" stroke="#2b2b2b" stroke-width="2.4" fill="none"  marker-end="url(#head)"/>
+<path d="M764 306 L926 306" stroke="#2b2b2b" stroke-width="2.4" fill="none"  marker-end="url(#head)"/>
+<path d="M926 345 L764 392" stroke="#2b2b2b" stroke-width="2.4" fill="none" stroke-dasharray="7 6" marker-end="url(#head)"/>
+<text x="985" y="400" font-size="20" text-anchor="middle">each worker commits after each order</text>
+<path d="M470 498 L470 454" stroke="#2b2b2b" stroke-width="2.4" fill="none"  marker-end="url(#head)"/>
+<path d="M700 452 L700 496" stroke="#2b2b2b" stroke-width="2.4" fill="none"  marker-end="url(#head)"/>
+</g></svg>

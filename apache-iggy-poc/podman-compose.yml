@@ -1,0 +1,28 @@
+services:
+  iggy:
+    image: docker.io/apache/iggy:0.10.0
+    container_name: apache-iggy-poc
+    cap_add:
+      - SYS_NICE
+    security_opt:
+      - seccomp=unconfined
+      - label=disable
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    environment:
+      IGGY_ROOT_USERNAME: ${IGGY_USERNAME}
+      IGGY_ROOT_PASSWORD: ${IGGY_PASSWORD}
+      IGGY_NODE_ADVERTISED_ADDRESS: localhost
+      IGGY_TCP_ADDRESS: 0.0.0.0:${IGGY_TCP_PORT}
+      IGGY_HTTP_WEB_UI: "true"
+      IGGY_HTTP_ADDRESS: 0.0.0.0:${IGGY_WEB_PORT}
+    ports:
+      - 127.0.0.1:${IGGY_TCP_PORT}:${IGGY_TCP_PORT}
+      - 127.0.0.1:${IGGY_WEB_PORT}:${IGGY_WEB_PORT}
+    volumes:
+      - iggy-data:/app/local_data
+
+volumes:
+  iggy-data:
